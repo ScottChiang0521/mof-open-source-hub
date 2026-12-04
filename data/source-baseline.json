@@ -80,7 +80,7 @@
     },
     "mofsimbench": {
       "url": "https://raw.githubusercontent.com/AI4ChemS/mofsim-bench/main/LICENSE",
-      "sha256": "b70382f54233cf583144ab25e5ffcf844bd11a0f9b83d63aaec8357ef9f5361c",
+      "sha256": "a41a29446ed409338597854dd821e9373ff11e135f2fdde50fdbecd9a9f12fdb",
       "detected": [
         "MIT"
       ]
